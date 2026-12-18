@@ -1,0 +1,4 @@
+tar xzf laggy-solver.tar.gz && cd laggy-solver
+pip3 install z3-solver
+cargo build --release        # needs Rust; if missing: https://rustup.rs
+python3 solve.py http://34.100.195.217:8081
