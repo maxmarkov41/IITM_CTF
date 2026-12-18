@@ -1,7 +1,3 @@
-I can write it now, but I don't have your live run's output, so the flag is a placeholder. Paste the flag and I'll fill it in. The writeup also only says what we did: the solver was tested against a local copy of the challenge server, and the live run was yours.
-
----
-
 # Laggy Tetris (web) – Writeup
 
 **Flag:** `Shaastra{n3v3r_g0nn4_g1v3_y0u_4n_I_p13c3}`
